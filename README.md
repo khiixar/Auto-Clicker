@@ -1,4 +1,3 @@
----
 
 # Auto-Clicker with Smart Detection
 
