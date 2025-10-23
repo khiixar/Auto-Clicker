@@ -44,6 +44,6 @@ If you need to click on a specific spot that isn't a "Next" button:
 
 ---
 
-> Crafted with ❤ by **khiixar**
+> Made with ❤ by **khiixar**
 
 >© 2025 Senyo Solutions. All rights reserved.
